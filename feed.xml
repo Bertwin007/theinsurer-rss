@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 13:08:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:01:52 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Am best maintains stable outlook for us commercial lines amid sustained pricing</title>
+      <link>https://www.theinsurer.com/ti/news/am-best-maintains-stable-outlook-for-us-commercial-lines-amid-sustained-pricing-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/am-best-maintains-stable-outlook-for-us-commercial-lines-amid-sustained-pricing-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 14:01:52 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-11-30</description>
+    </item>
     <item>
       <title>Burks excited about client opportunities after highstreet buys players health</title>
       <link>https://www.theinsurer.com/ti/news/burks-excited-about-client-opportunities-after-highstreet-buys-players-health-2026-11-30/</link>
@@ -398,14 +406,6 @@
       <pubDate>Wed, 25 Nov 2026 14:51:53 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-11-25</description>
-    </item>
-    <item>
-      <title>Rsum expands tera capacity outside the us</title>
-      <link>https://www.theinsurer.com/program-manager/news/rsum-expands-tera-capacity-outside-the-us-2026-11-25/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/program-manager/news/rsum-expands-tera-capacity-outside-the-us-2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 14:09:24 +0000</pubDate>
-      <category>Program Manager</category>
-      <description>Program Manager — 2026-11-25</description>
     </item>
   </channel>
 </rss>
