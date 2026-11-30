@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:57:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:08:33 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Burks excited about client opportunities after highstreet buys players health</title>
+      <link>https://www.theinsurer.com/ti/news/burks-excited-about-client-opportunities-after-highstreet-buys-players-health-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/burks-excited-about-client-opportunities-after-highstreet-buys-players-health-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:08:33 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-11-30</description>
+    </item>
     <item>
       <title>Lma publishes model cyber policy wording for uk smes</title>
       <link>https://www.theinsurer.com/cyber-risk/news/lma-publishes-model-cyber-policy-wording-for-uk-smes-2026-11-30/</link>
@@ -398,14 +406,6 @@
       <pubDate>Wed, 25 Nov 2026 14:09:24 +0000</pubDate>
       <category>Program Manager</category>
       <description>Program Manager — 2026-11-25</description>
-    </item>
-    <item>
-      <title>Axa uk and ireland names walker interim ceo as foley steps down</title>
-      <link>https://www.theinsurer.com/ti/news/axa-uk-and-ireland-names-walker-interim-ceo-as-foley-steps-down-2026-11-25/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/axa-uk-and-ireland-names-walker-interim-ceo-as-foley-steps-down-2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 13:56:45 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-11-25</description>
     </item>
   </channel>
 </rss>
