@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 08:28:04 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:53:21 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Celsiuspro to operate under global parametrics brand</title>
+      <link>https://www.theinsurer.com/parametric-insurer/news/celsiuspro-to-operate-under-global-parametrics-brand-2026-11-30/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/parametric-insurer/news/celsiuspro-to-operate-under-global-parametrics-brand-2026-11-30/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:53:21 +0000</pubDate>
+      <category>Parametric Insurer</category>
+      <description>Parametric Insurer — 2026-11-30</description>
+    </item>
     <item>
       <title>Exclusive starr to write iquw lloyds business via syndicate 1919 from 2027</title>
       <link>https://www.theinsurer.com/ti/news/exclusive-starr-to-write-iquw-lloyds-business-via-syndicate-1919-from-2027-2026-11-30/</link>
@@ -398,14 +406,6 @@
       <pubDate>Wed, 25 Nov 2026 12:07:42 +0000</pubDate>
       <category>Parametric Insurer</category>
       <description>Parametric Insurer — 2026-11-25</description>
-    </item>
-    <item>
-      <title>Exclusive tmk prepares cyber war product for 2027</title>
-      <link>https://www.theinsurer.com/ti/news/exclusive-tmk-prepares-cyber-war-product-for-2027-2026-11-25/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/exclusive-tmk-prepares-cyber-war-product-for-2027-2026-11-25/</guid>
-      <pubDate>Wed, 25 Nov 2026 08:23:33 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-11-25</description>
     </item>
   </channel>
 </rss>
