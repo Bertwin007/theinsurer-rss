@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 10:31:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 11:58:22 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Marsh hires rosin to lead north america actuarial advisory team</title>
+      <link>https://www.theinsurer.com/ti/news/marsh-hires-rosin-to-lead-north-america-actuarial-advisory-team-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/marsh-hires-rosin-to-lead-north-america-actuarial-advisory-team-2026-12-02/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:58:22 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-02</description>
+    </item>
     <item>
       <title>Aig appoints hands australia ceo yee succeeds him as talbot asia pacific chief</title>
       <link>https://www.theinsurer.com/ti/news/aig-appoints-hands-australia-ceo-yee-succeeds-him-as-talbot-asia-pacific-chief-2026-12-02/</link>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 30 Nov 2026 11:57:28 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-11-30</description>
-    </item>
-    <item>
-      <title>Argenta syndicate 1962 secures 80 million capacity ahead of 2027 launch</title>
-      <link>https://www.theinsurer.com/ti/news/argenta-syndicate-1962-secures-80-million-capacity-ahead-of-2027-launch-2026-11-30/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/argenta-syndicate-1962-secures-80-million-capacity-ahead-of-2027-launch-2026-11-30/</guid>
-      <pubDate>Mon, 30 Nov 2026 10:34:39 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-11-30</description>
     </item>
   </channel>
 </rss>
