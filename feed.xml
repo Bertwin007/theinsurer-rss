@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:43:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:40:04 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Hdi global us appoints mahan as chief strategy officer</title>
+      <link>https://www.theinsurer.com/ti/news/hdi-global-us-appoints-mahan-as-chief-strategy-officer-2026-12-04/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/hdi-global-us-appoints-mahan-as-chief-strategy-officer-2026-12-04/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:40:04 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-04</description>
+    </item>
     <item>
       <title>Swiss re targets earnings of 15 per share in 2027</title>
       <link>https://www.theinsurer.com/ti/news/swiss-re-targets-earnings-of-15-per-share-in-2027-2026-12-04/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 01 Dec 2026 20:37:04 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-12-01</description>
-    </item>
-    <item>
-      <title>Epic appoints new regional leaders for us</title>
-      <link>https://www.theinsurer.com/ti/news/epic-appoints-new-regional-leaders-for-us-2026-12-01/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/epic-appoints-new-regional-leaders-for-us-2026-12-01/</guid>
-      <pubDate>Tue, 01 Dec 2026 20:34:37 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-01</description>
     </item>
   </channel>
 </rss>
