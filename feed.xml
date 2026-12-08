@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:24:51 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 22:32:17 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Allstate ceo says days long tech outage was intentional report</title>
+      <link>https://www.theinsurer.com/ti/news/allstate-ceo-says-days-long-tech-outage-was-intentional-report-2026-12-08/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/allstate-ceo-says-days-long-tech-outage-was-intentional-report-2026-12-08/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:32:17 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-08</description>
+    </item>
     <item>
       <title>Swiss re to remain not overweight in cyber with losses increasing ceo</title>
       <link>https://www.theinsurer.com/cyber-risk/news/swiss-re-to-remain-not-overweight-in-cyber-with-losses-increasing-ceo-2026-12-08/</link>
@@ -398,14 +406,6 @@
       <pubDate>Fri, 04 Dec 2026 18:14:53 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-04</description>
-    </item>
-    <item>
-      <title>Normanmax names england active underwriter of lloyds syndicate 3939</title>
-      <link>https://www.theinsurer.com/parametric-insurer/news/normanmax-names-england-active-underwriter-of-lloyds-syndicate-3939-2026-12-04/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/parametric-insurer/news/normanmax-names-england-active-underwriter-of-lloyds-syndicate-3939-2026-12-04/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:39:03 +0000</pubDate>
-      <category>Parametric Insurer</category>
-      <description>Parametric Insurer — 2026-12-04</description>
     </item>
   </channel>
 </rss>
