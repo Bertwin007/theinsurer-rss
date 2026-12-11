@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:56:42 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 20:07:41 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Insurance broker stocks seem expensive with goosehead particularly vulnerable</title>
+      <link>https://www.theinsurer.com/ti/news/insurance-broker-stocks-seem-expensive-with-goosehead-particularly-vulnerable-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/insurance-broker-stocks-seem-expensive-with-goosehead-particularly-vulnerable-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:07:41 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-11</description>
+    </item>
     <item>
       <title>Lloyds confirms redundancies following oversight restructuring</title>
       <link>https://www.theinsurer.com/ti/news/lloyds-confirms-redundancies-following-oversight-restructuring-2026-12-11/</link>
@@ -398,14 +406,6 @@
       <pubDate>Wed, 09 Dec 2026 13:48:36 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-12-09</description>
-    </item>
-    <item>
-      <title>Insurtech ny closes 10 million seed stage venture fund</title>
-      <link>https://www.theinsurer.com/ti/news/insurtech-ny-closes-10-million-seed-stage-venture-fund-2026-12-09/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/insurtech-ny-closes-10-million-seed-stage-venture-fund-2026-12-09/</guid>
-      <pubDate>Wed, 09 Dec 2026 13:04:17 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-09</description>
     </item>
   </channel>
 </rss>
