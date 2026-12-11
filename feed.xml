@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:06:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:24:55 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Guillaume bonnissents insurance technology diary personally speaking</title>
+      <link>https://www.theinsurer.com/ti/comment/guillaume-bonnissents-insurance-technology-diary-personally-speaking-2026-12-11/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/comment/guillaume-bonnissents-insurance-technology-diary-personally-speaking-2026-12-11/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:24:55 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-11</description>
+    </item>
     <item>
       <title>Guideone promotes sheets to ceo</title>
       <link>https://www.theinsurer.com/e-and-s/news/guideone-promotes-sheets-to-ceo-2026-12-10/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 08 Dec 2026 18:09:22 +0000</pubDate>
       <category>Program Manager</category>
       <description>Program Manager — 2026-12-08</description>
-    </item>
-    <item>
-      <title>Gallagher re appoints roddy as global construction product head</title>
-      <link>https://www.theinsurer.com/ti/news/gallagher-re-appoints-roddy-as-global-construction-product-head-2026-12-08/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/gallagher-re-appoints-roddy-as-global-construction-product-head-2026-12-08/</guid>
-      <pubDate>Tue, 08 Dec 2026 18:04:46 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-08</description>
     </item>
   </channel>
 </rss>
