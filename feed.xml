@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 20:34:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:25:47 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Property market softening to continue into 2027 as casualty competition</title>
+      <link>https://www.theinsurer.com/ti/news/property-market-softening-to-continue-into-2027-as-casualty-competition-2026-12-14/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/property-market-softening-to-continue-into-2027-as-casualty-competition-2026-12-14/</guid>
+      <pubDate>Mon, 14 Dec 2026 22:25:47 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-14</description>
+    </item>
     <item>
       <title>Habitational market softening with more carriers and mgas entering burns wilcox</title>
       <link>https://www.theinsurer.com/e-and-s/news/habitational-market-softening-with-more-carriers-and-mgas-entering-burns-wilcox-2026-12-14/</link>
@@ -398,14 +406,6 @@
       <pubDate>Thu, 10 Dec 2026 12:45:26 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-10</description>
-    </item>
-    <item>
-      <title>Resilience consolidates capacity agreements into lloyds panel</title>
-      <link>https://www.theinsurer.com/cyber-risk/news/resilience-consolidates-capacity-agreements-into-lloyds-panel-2026-12-10/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/cyber-risk/news/resilience-consolidates-capacity-agreements-into-lloyds-panel-2026-12-10/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:07:14 +0000</pubDate>
-      <category>Cyber Risk</category>
-      <description>Cyber Risk — 2026-12-10</description>
     </item>
   </channel>
 </rss>
