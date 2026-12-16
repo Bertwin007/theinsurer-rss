@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 21:44:37 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:07:55 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Sp upgrades tokio marine to aa minus on business and asset diversification</title>
+      <link>https://www.theinsurer.com/ti/news/sp-upgrades-tokio-marine-to-aa-minus-on-business-and-asset-diversification-2026-12-16/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/sp-upgrades-tokio-marine-to-aa-minus-on-business-and-asset-diversification-2026-12-16/</guid>
+      <pubDate>Wed, 16 Dec 2026 23:07:55 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-16</description>
+    </item>
     <item>
       <title>The hanover hires liberty mutuals bills to lead small commercial middle market</title>
       <link>https://www.theinsurer.com/ti/news/the-hanover-hires-liberty-mutuals-bills-to-lead-small-commercial-middle-market-2026-12-16/</link>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 14 Dec 2026 11:07:41 +0000</pubDate>
       <category>Program Manager</category>
       <description>Program Manager — 2026-12-14</description>
-    </item>
-    <item>
-      <title>Colombias grupo ilao acquires seven mexican brokers</title>
-      <link>https://www.theinsurer.com/ti/news/colombias-grupo-ilao-acquires-seven-mexican-brokers-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/colombias-grupo-ilao-acquires-seven-mexican-brokers-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:48:54 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-14</description>
     </item>
   </channel>
 </rss>
