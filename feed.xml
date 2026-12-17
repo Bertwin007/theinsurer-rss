@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 13:28:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 15:07:14 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Allstates november cat losses offset by 163 million wildfire subrogation</title>
+      <link>https://www.theinsurer.com/ti/news/allstates-november-cat-losses-offset-by-163-million-wildfire-subrogation-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/allstates-november-cat-losses-offset-by-163-million-wildfire-subrogation-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:07:14 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-17</description>
+    </item>
     <item>
       <title>New zealands nat cat reinsurance programme adds gallagher re as broker</title>
       <link>https://www.theinsurer.com/ti/news/new-zealands-nat-cat-reinsurance-programme-adds-gallagher-re-as-broker-2026-12-17/</link>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 14 Dec 2026 22:25:47 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-14</description>
-    </item>
-    <item>
-      <title>Habitational market softening with more carriers and mgas entering burns wilcox</title>
-      <link>https://www.theinsurer.com/e-and-s/news/habitational-market-softening-with-more-carriers-and-mgas-entering-burns-wilcox-2026-12-14/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/e-and-s/news/habitational-market-softening-with-more-carriers-and-mgas-entering-burns-wilcox-2026-12-14/</guid>
-      <pubDate>Mon, 14 Dec 2026 20:34:17 +0000</pubDate>
-      <category>E&amp;S Insurer</category>
-      <description>E&amp;S Insurer — 2026-12-14</description>
     </item>
   </channel>
 </rss>
