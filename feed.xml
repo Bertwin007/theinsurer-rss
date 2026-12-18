@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:46:18 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:34:46 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Howden us announces giulietti as vice chairman after lockton files litigation</title>
+      <link>https://www.theinsurer.com/ti/news/howden-us-announces-giulietti-as-vice-chairman-after-lockton-files-litigation-2026-12-17/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/howden-us-announces-giulietti-as-vice-chairman-after-lockton-files-litigation-2026-12-17/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:34:46 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-17</description>
+    </item>
     <item>
       <title>Amwins expands casualty appetite to include consumer health nutraceutical and</title>
       <link>https://www.theinsurer.com/program-manager/news/amwins-expands-casualty-appetite-to-include-consumer-health-nutraceutical-and-2026-12-17/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 15 Dec 2026 13:03:46 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-12-15</description>
-    </item>
-    <item>
-      <title>Pelagos ceo interest in business has grown on all fronts since rebrand</title>
-      <link>https://www.theinsurer.com/tv/close-quarter/pelagos-ceo-interest-in-business-has-grown-on-all-fronts-since-rebrand-2026-12-15/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/tv/close-quarter/pelagos-ceo-interest-in-business-has-grown-on-all-fronts-since-rebrand-2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 +0000</pubDate>
-      <category>The Insurer TV</category>
-      <description>The Insurer TV — 2026-12-15</description>
     </item>
   </channel>
 </rss>
