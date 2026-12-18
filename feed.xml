@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:34:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:00:01 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Guillaume bonnissents insurance technology diary blankety blank</title>
+      <link>https://www.theinsurer.com/ti/comment/guillaume-bonnissents-insurance-technology-diary-blankety-blank-2026-12-18/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/comment/guillaume-bonnissents-insurance-technology-diary-blankety-blank-2026-12-18/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:01 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-18</description>
+    </item>
     <item>
       <title>Howden us announces giulietti as vice chairman after lockton files litigation</title>
       <link>https://www.theinsurer.com/ti/news/howden-us-announces-giulietti-as-vice-chairman-after-lockton-files-litigation-2026-12-17/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 15 Dec 2026 14:36:31 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-15</description>
-    </item>
-    <item>
-      <title>Exclusive converge raises 25 million series b eyes captive</title>
-      <link>https://www.theinsurer.com/cyber-risk/news/exclusive-converge-raises-25-million-series-b-eyes-captive-2026-12-15/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/cyber-risk/news/exclusive-converge-raises-25-million-series-b-eyes-captive-2026-12-15/</guid>
-      <pubDate>Tue, 15 Dec 2026 13:03:46 +0000</pubDate>
-      <category>Cyber Risk</category>
-      <description>Cyber Risk — 2026-12-15</description>
     </item>
   </channel>
 </rss>
