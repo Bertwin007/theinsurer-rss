@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:08:23 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 19:27:21 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Emaxx launches new 20 million lloyds line slip excess facility</title>
+      <link>https://www.theinsurer.com/program-manager/news/emaxx-launches-new-20-million-lloyds-line-slip-excess-facility-2026-12-22/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/program-manager/news/emaxx-launches-new-20-million-lloyds-line-slip-excess-facility-2026-12-22/</guid>
+      <pubDate>Tue, 22 Dec 2026 19:27:21 +0000</pubDate>
+      <category>Program Manager</category>
+      <description>Program Manager — 2026-12-22</description>
+    </item>
     <item>
       <title>Wr berkley names mcdonough as executive vice president</title>
       <link>https://www.theinsurer.com/ti/news/wr-berkley-names-mcdonough-as-executive-vice-president-2026-12-22/</link>
@@ -398,14 +406,6 @@
       <pubDate>Thu, 17 Dec 2026 22:45:20 +0000</pubDate>
       <category>Program Manager</category>
       <description>Program Manager — 2026-12-17</description>
-    </item>
-    <item>
-      <title>Hamilton sponsors 300 million easton re catastrophe bond</title>
-      <link>https://www.theinsurer.com/ti/news/hamilton-sponsors-300-million-easton-re-catastrophe-bond-2026-12-17/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/hamilton-sponsors-300-million-easton-re-catastrophe-bond-2026-12-17/</guid>
-      <pubDate>Thu, 17 Dec 2026 22:43:57 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-17</description>
     </item>
   </channel>
 </rss>
