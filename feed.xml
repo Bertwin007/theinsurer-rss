@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 11:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:02:02 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Exclusive axa and generali explore new aggregate property purchases</title>
+      <link>https://www.theinsurer.com/ti/news/exclusive-axa-and-generali-explore-new-aggregate-property-purchases-2026-12-24/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/exclusive-axa-and-generali-explore-new-aggregate-property-purchases-2026-12-24/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:02:02 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-24</description>
+    </item>
     <item>
       <title>Af group specialty lines president fusner to retire</title>
       <link>https://www.theinsurer.com/ti/news/af-group-specialty-lines-president-fusner-to-retire-2026-12-24/</link>
@@ -398,14 +406,6 @@
       <pubDate>Mon, 21 Dec 2026 12:11:34 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-21</description>
-    </item>
-    <item>
-      <title>Exclusive green shield expands homeowners program to 11 states adds pinion</title>
-      <link>https://www.theinsurer.com/e-and-s/news/exclusive-green-shield-expands-homeowners-program-to-11-states-adds-pinion-2026-12-21/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/e-and-s/news/exclusive-green-shield-expands-homeowners-program-to-11-states-adds-pinion-2026-12-21/</guid>
-      <pubDate>Mon, 21 Dec 2026 12:08:25 +0000</pubDate>
-      <category>E&amp;S Insurer</category>
-      <description>E&amp;S Insurer — 2026-12-21</description>
     </item>
   </channel>
 </rss>
