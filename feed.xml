@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:03:21 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 16:40:09 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Most reinsurers still expected to comfortably cover cost of capital in 2027 aon</title>
+      <link>https://www.theinsurer.com/ti/news/most-reinsurers-still-expected-to-comfortably-cover-cost-of-capital-in-2027-aon-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/most-reinsurers-still-expected-to-comfortably-cover-cost-of-capital-in-2027-aon-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:40:09 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-29</description>
+    </item>
     <item>
       <title>Gallagher bolsters london market property with quintet of hires</title>
       <link>https://www.theinsurer.com/ti/news/gallagher-bolsters-london-market-property-with-quintet-of-hires-2026-12-29/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 22 Dec 2026 16:10:02 +0000</pubDate>
       <category>The Insurer</category>
       <description>The Insurer — 2026-12-22</description>
-    </item>
-    <item>
-      <title>K2 international launches cyber specialty unit led by spencer sim</title>
-      <link>https://www.theinsurer.com/cyber-risk/news/k2-international-launches-cyber-specialty-unit-led-by-spencer-sim-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/cyber-risk/news/k2-international-launches-cyber-specialty-unit-led-by-spencer-sim-2026-12-22/</guid>
-      <pubDate>Tue, 22 Dec 2026 14:35:23 +0000</pubDate>
-      <category>Cyber Risk</category>
-      <description>Cyber Risk — 2026-12-22</description>
     </item>
   </channel>
 </rss>
