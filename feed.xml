@@ -5,8 +5,16 @@
     <link>https://www.theinsurer.com/</link>
     <description>Latest articles from theinsurer.com, built from the public sitemap. Titles are taken from the article URL.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:40:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 13:03:21 +0000</lastBuildDate>
     <ns0:link href="https://bertwin007.github.io/theinsurer-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gallagher bolsters london market property with quintet of hires</title>
+      <link>https://www.theinsurer.com/ti/news/gallagher-bolsters-london-market-property-with-quintet-of-hires-2026-12-29/</link>
+      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/gallagher-bolsters-london-market-property-with-quintet-of-hires-2026-12-29/</guid>
+      <pubDate>Tue, 29 Dec 2026 13:03:21 +0000</pubDate>
+      <category>The Insurer</category>
+      <description>The Insurer — 2026-12-29</description>
+    </item>
     <item>
       <title>Ai claims frequency and rates biggest themes for cyber insurance in 2027</title>
       <link>https://www.theinsurer.com/ti/analysis/ai-claims-frequency-and-rates-biggest-themes-for-cyber-insurance-in-2027-2026-12-29/</link>
@@ -398,14 +406,6 @@
       <pubDate>Tue, 22 Dec 2026 14:35:23 +0000</pubDate>
       <category>Cyber Risk</category>
       <description>Cyber Risk — 2026-12-22</description>
-    </item>
-    <item>
-      <title>Lancashire secures 250 million retro cover through debut cat bond</title>
-      <link>https://www.theinsurer.com/ti/news/lancashire-secures-250-million-retro-cover-through-debut-cat-bond-2026-12-22/</link>
-      <guid isPermaLink="true">https://www.theinsurer.com/ti/news/lancashire-secures-250-million-retro-cover-through-debut-cat-bond-2026-12-22/</guid>
-      <pubDate>Tue, 22 Dec 2026 12:51:58 +0000</pubDate>
-      <category>The Insurer</category>
-      <description>The Insurer — 2026-12-22</description>
     </item>
   </channel>
 </rss>
